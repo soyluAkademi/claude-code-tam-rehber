@@ -1,7 +1,7 @@
 # Claude Code Tam Rehber · örnek dosyalar
 
 ZekAI Abi kanalındaki **"Claude Code Tam Rehber: Kurulum, Hafıza, MCP, Ajanlar"** videosunda kullanılan dosyalar.
-Kanal: https://www.youtube.com/@ZekaiAbi
+Video: https://www.youtube.com/watch?v=OHcb0OWRk1g · Kanal: https://www.youtube.com/@ZekaiAbi
 
 Video Aralık 2026'da, Claude Code **2.1.334** ile hazırlandı. Bu depo Anthropic ile bağlantılı değildir.
 
